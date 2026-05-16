@@ -1,0 +1,15 @@
+Cybersecurity protects systems.
+
+SQL Injection attacks databases.
+
+Phishing steals passwords.
+
+Firewalls protect networks.
+
+VPN improves privacy.
+
+Ethical hacking is legal.
+
+Malware is harmful software.
+
+SOC analysts monitor threats.
